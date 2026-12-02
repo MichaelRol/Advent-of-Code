@@ -7,7 +7,8 @@ import com.google.common.base.Stopwatch;
 public class Aoc2026 {
 
   private static final List<Integer> VALID_DAYS = List.of(
-      1);
+      1,
+      2);
 
   public static void main(String[] args) {
     if (args.length > 2) {
